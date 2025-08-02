@@ -1,0 +1,13 @@
+html{
+    margin: 15px;
+}
+div{
+    background-color: white;
+    margin: 5px;
+    font-weight: 100;
+    margin: 10px;
+
+}
+table,th,tr,td{
+    border: 1px solid black;
+}
